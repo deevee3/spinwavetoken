@@ -3,7 +3,7 @@
 > The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.
 
 Canonical: https://spinwave.tech/how.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## HOW IT WILL WORK
 The mechanism, step by step. Decided, not built yet.

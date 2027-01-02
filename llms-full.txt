@@ -2,7 +2,7 @@
 
 > SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. It holds persistent records that Pearls, Glenride's methodology, structures and connects, and Witness attests. STANZA is its mode of data transfer, represented by monetary value or attested certificates; reader licensing is live via Cross-Chain.
 
-Generated: 2027-01-01
+Generated: 2027-01-02
 
 ---
 
@@ -13,7 +13,7 @@ Generated: 2027-01-01
 > SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Persistent records for Pearls, Glenride's methodology, and Witness provenance.
 
 Canonical: https://spinwave.tech/
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## SpinWave is the database.
 The persistent record layer at the foundation of Glenride. Pearls structures what SpinWave holds. Witness attests it.
@@ -102,7 +102,7 @@ No sign-in. Record ID, certificate ID, or Base hash.
 > The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.
 
 Canonical: https://spinwave.tech/tale.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 Published: 2026 · Updated: December 8, 2026
 ## The maze
@@ -150,13 +150,13 @@ Ideas set free.
 > STANZA exactly as it stands: live on Base; liquidity pool not yet activated, no market yet.
 
 Canonical: https://spinwave.tech/token.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## At a glance
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of January 1, 2027 |
+| Status | Live — deployed and on-chain, as of January 2, 2027 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
@@ -226,9 +226,22 @@ Here's the whole path, honestly. The liquidity pool has not been activated yet, 
 **Verify the contract** — it must match `0xf629f16ba91086e266accc417d10742f76207ba3`. If it doesn't, stop.
 5
 **Do not swap yet.** The pool is not active and there is no price.
+### Connect a wallet
+Buying STANZA is coming soon. The pool is not activated yet, so there is no market, no price, and no swap. Connect a wallet to see your balance, or license a work today.
+Wallet
+Not connected
+STANZA balance
+Amount of Wrapped TAO
+Slippage tolerance %
+No quote. There is no price until the pool activates.
+Wallet connection is read-only until you approve a transaction in your own wallet. Never share a seed phrase.
+**License a work today.** Read $1 · Citation $25 · Commercial $150 · Exclusive $500. Pay with a wallet or PayPal through Cross-Chain, settle on Base, license recorded on-chain.
+[License this work](https://crosschain.spinwave.tech/work/stanza-license-it-from-anywhere-cross-chain-design)
+[Checkout](https://crosschain.spinwave.tech/checkout?work=stanza-license-it-from-anywhere-cross-chain-design&tier=read)
+[License lookup](https://crosschain.spinwave.tech/lookup)
 Contract address — scan to copy it straight into your wallet.
-[OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
-Loads the Wrapped TAO → STANZA swap on Base with the verified contract prefilled. Nothing here is financial advice.
+[INSPECT PAIR IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
+Loads the Wrapped TAO → STANZA pair on Base with the verified contract prefilled, for inspection only. Do not swap yet. Nothing here is financial advice.
 
 ## Related
 
@@ -245,7 +258,7 @@ Loads the Wrapped TAO → STANZA swap on Base with the verified contract prefill
 > Where the STANZA sits today and how it will move, hop by hop.
 
 Canonical: https://spinwave.tech/flow.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## CAPITAL FLOW
 Where STANZA sits today, hop by hop. Live, on-chain.
@@ -303,7 +316,7 @@ The on-chain figures above are read from Base. The planned flows are not live �
 > What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.
 
 Canonical: https://spinwave.tech/trust.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 Published: 2026 · Updated: December 9, 2026
 ## TRUST CENTER
@@ -356,7 +369,7 @@ Said plainly, because the fox respects a reader who reads:
 > The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.
 
 Canonical: https://spinwave.tech/how.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## HOW IT WILL WORK
 The mechanism, step by step. Decided, not built yet.
@@ -543,7 +556,7 @@ Certified only when the Base anchor has confirmed.
 > What SpinWave collects (almost nothing) and what it does not. Plain language.
 
 Canonical: https://spinwave.tech/privacy.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## PRIVACY POLICY
 What we collect, what we don't, and why there's so little to say.
@@ -595,7 +608,7 @@ Last updated: December 2, 2026.
 > What STANZA is, what it is not, and the responsibilities of using this site. Plain language.
 
 Canonical: https://spinwave.tech/terms.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## TERMS OF SERVICE
 The whole arrangement, without the legalese fog.
@@ -649,7 +662,7 @@ Last updated: December 1, 2026.
 > The SpinWave operator dashboard: your works, verdicts, verified wallet, and certificates. Sign-in required.
 
 Canonical: https://spinwave.tech/dashboard.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## Verify a certificate
 Anyone can check a SpinWave certificate here, with no sign-in. Enter a record ID, a certificate ID, or a Base transaction hash.

@@ -11,7 +11,7 @@ export const REGISTRY = {
     "title": "SpinWave \u2014 Glenride's database",
     "description": "SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. Persistent records for Pearls, Glenride's methodology, and Witness provenance.",
     "ai_summary": "SpinWave is the database at the foundation of Glenride, the intelligence infrastructure company. It holds persistent records that Pearls, Glenride's methodology, structures and connects, and Witness attests. Reader licensing is live via Cross-Chain; the formal licensing launch is January 15, 2027.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "tale": {
@@ -23,7 +23,7 @@ export const REGISTRY = {
     "title": "The Tale of Reynard \u2014 SpinWave",
     "description": "The tale behind SpinWave: Archimedes, Reynard the fox, and the straight line through the paywall maze.",
     "ai_summary": "The tale behind SpinWave: Archimedes wrote that the straight line is the least; Reynard the fox routed around the courts of the powerful; SpinWave draws the straight line a third time, through the paywall maze.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "flow": {
@@ -35,7 +35,7 @@ export const REGISTRY = {
     "title": "Capital Flow \u2014 SpinWave",
     "description": "Where the STANZA sits today and how it will move, hop by hop.",
     "ai_summary": "Capital flow for STANZA: 100 billion minted October 17, 2026; 85 billion allocated to the Uniswap V4 pool paired with Wrapped TAO, 15 billion under creator vesting, and the pool not yet activated. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "token": {
@@ -47,7 +47,7 @@ export const REGISTRY = {
     "title": "Token Status \u2014 SpinWave",
     "description": "STANZA exactly as it stands: live on Base; liquidity pool not yet activated, no market yet.",
     "ai_summary": "STANZA is live on Base at contract 0xf629f16ba91086e266accc417d10742f76207ba3, with 100 billion supply, 85 billion allocated to the liquidity pool and 15 billion under creator vesting. The pool has not been activated yet, so there is no market and no price.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "trust": {
@@ -59,7 +59,7 @@ export const REGISTRY = {
     "title": "Trust Center \u2014 SpinWave",
     "description": "What is live, what is not, and what a pending recognition actually is. The SpinWave trust center.",
     "ai_summary": "The SpinWave trust center: what is live, what is not, and what a pending recognition actually is. Scholar recognition is locked until Phase 1; reader licensing is live via Cross-Chain; the STANZA token is live on Base and its liquidity pool has not been activated yet.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "how": {
@@ -71,7 +71,7 @@ export const REGISTRY = {
     "title": "How It Will Work \u2014 SpinWave",
     "description": "The frozen SpinWave mechanism: scholar upload, license tiers, reader access. What's being built next.",
     "ai_summary": "How SpinWave will work: scholars upload manuscripts and datasets, recognition is recorded as pending STANZA, and readers license work directly via Cross-Chain, live now, with payment settling on Base to the scholar. The repository mechanism is decided, not built.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "letter": {
@@ -119,7 +119,7 @@ export const REGISTRY = {
     "title": "Privacy Policy \u2014 SpinWave",
     "description": "What SpinWave collects (almost nothing) and what it does not. Plain language.",
     "ai_summary": "SpinWave is a mostly static website with optional sign-in, no analytics, and no advertising trackers. Signed out it collects almost nothing; signed in it keeps only what sign-in, the waitlist, and your dashboard need.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "terms": {
@@ -131,7 +131,7 @@ export const REGISTRY = {
     "title": "Terms of Service \u2014 SpinWave",
     "description": "What STANZA is, what it is not, and the responsibilities of using this site. Plain language.",
     "ai_summary": "STANZA is a utility token for recognizing scholars and licensing their work. It is not an investment, and SpinWave makes no promises about its value.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   },
   "dashboard": {
@@ -143,7 +143,7 @@ export const REGISTRY = {
     "title": "Inside SpinWave",
     "description": "The SpinWave operator dashboard: your works, verdicts, verified wallet, and certificates. Sign-in required.",
     "ai_summary": "Inside SpinWave: the operator dashboard for signed-in scholars and reviewers \u2014 works in the pipeline, verdicts in writing, verified wallet, and certificates. Sign-in required.",
-    "lastmod": "2026-12-31",
+    "lastmod": "2027-01-01",
     "dynamic": false
   }
 };

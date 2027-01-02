@@ -3,7 +3,7 @@
 > What STANZA is, what it is not, and the responsibilities of using this site. Plain language.
 
 Canonical: https://spinwave.tech/terms.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## TERMS OF SERVICE
 The whole arrangement, without the legalese fog.

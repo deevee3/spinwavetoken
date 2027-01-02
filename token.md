@@ -3,13 +3,13 @@
 > STANZA exactly as it stands: live on Base; liquidity pool not yet activated, no market yet.
 
 Canonical: https://spinwave.tech/token.html
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## At a glance
 
 | Fact | Detail |
 |---|---|
-| Status | Live — deployed and on-chain, as of January 1, 2027 |
+| Status | Live — deployed and on-chain, as of January 2, 2027 |
 | Contract (STANZA) | `0xf629f16ba91086e266accc417d10742f76207ba3` ([View on Basescan](https://basescan.org/address/0xf629f16ba91086e266accc417d10742f76207ba3)) |
 | Network | Base — and only Base |
 | Supply | 100,000,000,000 STANZA |
@@ -79,9 +79,22 @@ Here's the whole path, honestly. The liquidity pool has not been activated yet, 
 **Verify the contract** — it must match `0xf629f16ba91086e266accc417d10742f76207ba3`. If it doesn't, stop.
 5
 **Do not swap yet.** The pool is not active and there is no price.
+### Connect a wallet
+Buying STANZA is coming soon. The pool is not activated yet, so there is no market, no price, and no swap. Connect a wallet to see your balance, or license a work today.
+Wallet
+Not connected
+STANZA balance
+Amount of Wrapped TAO
+Slippage tolerance %
+No quote. There is no price until the pool activates.
+Wallet connection is read-only until you approve a transaction in your own wallet. Never share a seed phrase.
+**License a work today.** Read $1 · Citation $25 · Commercial $150 · Exclusive $500. Pay with a wallet or PayPal through Cross-Chain, settle on Base, license recorded on-chain.
+[License this work](https://crosschain.spinwave.tech/work/stanza-license-it-from-anywhere-cross-chain-design)
+[Checkout](https://crosschain.spinwave.tech/checkout?work=stanza-license-it-from-anywhere-cross-chain-design&tier=read)
+[License lookup](https://crosschain.spinwave.tech/lookup)
 Contract address — scan to copy it straight into your wallet.
-[OPEN IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
-Loads the Wrapped TAO → STANZA swap on Base with the verified contract prefilled. Nothing here is financial advice.
+[INSPECT PAIR IN UNISWAP →](https://app.uniswap.org/swap?chain=base&inputCurrency=0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67&outputCurrency=0xf629f16ba91086e266accc417d10742f76207ba3)
+Loads the Wrapped TAO → STANZA pair on Base with the verified contract prefilled, for inspection only. Do not swap yet. Nothing here is financial advice.
 
 ## Related
 
