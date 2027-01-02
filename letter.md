@@ -12,7 +12,7 @@ That's why the token is now **STANZA**, by **SpinWave**. SpinWave is Glenride's 
 ## What changed, plainly
 **STANZA — the token going forward**
 `0xf629f16ba91086e266accc417d10742f76207ba3`
-Launched October 17, 2026, on Base. 100 billion supply: 85% in the liquidity pool, 15% in creator vesting (one year, 30-day cliff — the cliff passed in mid-November; vesting runs to October 2027).
+Launched October 17, 2026, on Base. 100 billion supply: 85% allocated to the liquidity pool (not yet activated), 15% in creator vesting (one year, 30-day cliff — the cliff passed in mid-November; vesting runs to October 2027).
 **$SPIN — superseded, not erased**
 `0x4c972afefa2e4552307b87cf944e53136c361ba3`
 The first deployment, September 27, 2026. The pool went up and never saw a single trade. It stays on the record — on-chain and on our token page — because history you can verify is worth more than history you hide.
